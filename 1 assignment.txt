@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Introduction Page</title>
+</head>
+<body>
+
+    <!-- Main Heading -->
+    <h1>Bisma Hussain</h1>
+
+    <!-- Sub Heading -->
+    <h2>Student & Future Web Developer</h2>
+
+    <!-- Horizontal Line -->
+    <hr>
+
+    <!-- Introduction Paragraph -->
+    <p>
+        Hello! My name is Bisma Hussain and I am a school student.<br>
+        I am currently learning <b>HTML</b> and I really enjoy it because it is very <i>interesting</i>.<br>
+        My dream is to become a successful web developer and build amazing websites one day.
+    </p>
+
+    <!--Mini Blog Post --> 
+    <h3>My Favorite Hobby: Drawing</h3>
+
+    <p>
+        My favorite hobby is drawing because it helps me relax and feel happy after a busy day.<br>
+        <b>I love spending my free time making sketches and creative art.</b><br>
+        <i>Drawing allows me to express my thoughts, emotions, and imagination.</i>
+    </p>
+</body>
+</html>
